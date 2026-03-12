@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ashby Auto Sales</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#111;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#333;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:url("https://images.unsplash.com/photo-1503376780353-7e6692767b70");
+background-size:cover;
+color:white;
+padding:100px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.section{
+padding:40px;
+text-align:center;
+}
+
+.inventory{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.car{
+background:white;
+padding:15px;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.car img{
+width:100%;
+border-radius:6px;
+}
+
+.price{
+color:green;
+font-size:22px;
+font-weight:bold;
+}
+
+footer{
+background:#111;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Ashby Auto Sales</h1>
+<p>Quality Used Cars $2,000 – $6,000</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#inventory">Inventory</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h1>Affordable Cars You Can Trust</h1>
+<p>No Pressure • Cash Deals • Great Prices</p>
+</section>
+
+<section class="section" id="inventory">
+<h2>Current Inventory</h2>
+
+<div class="inventory">
+
+<div class="car">
+<img src="https://images.unsplash.com/photo-1549924231-f129b911e442">
+<h3>2010 Honda Civic</h3>
+<p class="price">$4,500</p>
+<p>120k miles • Clean title</p>
+</div>
+
+<div class="car">
+<img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d">
+<h3>2008 Toyota Camry</h3>
+<p class="price">$3,900</p>
+<p>150k miles • Reliable daily</p>
+</div>
+
+<div class="car">
+<img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537">
+<h3>2012 Chevy Malibu</h3>
+<p class="price">$3,200</p>
+<p>Good condition • Cold AC</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="contact">
+<h2>Contact Us</h2>
+
+<p>Call or Text: (555) 555-5555</p>
+<p>Email: sales@ashbyautosales.com</p>
+<p>Location: Louisville, KY</p>
+
+</section>
+
+<footer>
+<p>© 2026 Ashby Auto Sales</p>
+</footer>
+
+</body>
+</html>
